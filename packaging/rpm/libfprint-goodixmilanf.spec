@@ -1,11 +1,11 @@
 # libfprint + goodixmilanf driver for the Goodix 27c6:5301 fingerprint reader.
 # Replaces Fedora's libfprint (same name, higher version), so fprintd keeps working.
-%global commit 8b6e4e39bee58de2774222e3730269def470b157
+%global commit e7d5dff00aec813df43ed8d13dcd5b5e6ee1ca9b
 %global shortcommit %(c=%{commit}; echo ${c:0:8})
 
 Name:           libfprint
 Version:        1.94.100
-Release:        100.goodixmilanf1%{?dist}
+Release:        100.goodixmilanf2%{?dist}
 Summary:        Fingerprint library with the Goodix 27c6:5301 (Milan F) driver
 License:        LGPL-2.1-or-later
 URL:            https://github.com/pirates-killer/libfprint-goodix-5301
@@ -46,5 +46,8 @@ rm -rf %{buildroot}%{_includedir} %{buildroot}%{_libdir}/pkgconfig %{buildroot}%
 %{_datadir}/metainfo/org.freedesktop.libfprint.metainfo.xml
 
 %changelog
+* Fri Dec 11 2026 pirates-killer - 1.94.100-100.goodixmilanf2
+- Rebased on upstream libfprint e7d5dff0 (v1.94.100-14)
+
 * Fri Nov 20 2026 pirates-killer - 1.94.100-100.goodixmilanf1
 - Upstream libfprint 8b6e4e39 with the goodixmilanf driver

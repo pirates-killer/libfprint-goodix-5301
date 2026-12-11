@@ -21,7 +21,7 @@ cd /root
 rm -rf libfprint
 git clone -q https://gitlab.freedesktop.org/libfprint/libfprint.git
 cd libfprint
-git -c advice.detachedHead=false checkout -q 8b6e4e39bee58de2774222e3730269def470b157
+git -c advice.detachedHead=false checkout -q e7d5dff00aec813df43ed8d13dcd5b5e6ee1ca9b
 git apply /share/patches/0001-goodixmilanf-Add-driver-for-Goodix-Milan-F-27c6-5301.patch
 meson setup build --prefix=/usr -Ddoc=false -Dgtk-examples=false -Dintrospection=false >/root/meson-setup.log 2>&1 || { tail -30 /root/meson-setup.log; exit 1; }
 ninja -C build >/root/ninja.log 2>&1 || { grep -E "error|FAILED" /root/ninja.log | head -30; exit 1; }

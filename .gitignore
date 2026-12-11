@@ -9,3 +9,6 @@ arch/libfprint/
 arch/*.pkg.tar.*
 __pycache__/
 dist/
+packaging/test/img-*/
+packaging/test/rootfs-*/
+packaging/test/*.log

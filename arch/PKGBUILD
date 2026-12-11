@@ -3,8 +3,8 @@
 #
 # Build:   makepkg -si
 pkgname=libfprint-goodixmilanf
-_commit=8b6e4e39bee58de2774222e3730269def470b157   # upstream master, v1.94.100-11
-pkgver=1.94.100.r11.g8b6e4e3
+_commit=e7d5dff00aec813df43ed8d13dcd5b5e6ee1ca9b   # upstream master, v1.94.100-14
+pkgver=1.94.100.r14.ge7d5dff
 pkgrel=1
 pkgdesc="libfprint with the Goodix Milan F (27c6:5301) fingerprint driver"
 arch=(x86_64 aarch64)
@@ -18,7 +18,7 @@ source=("libfprint::git+https://gitlab.freedesktop.org/libfprint/libfprint.git#c
         "0001-goodixmilanf-Add-driver-for-Goodix-Milan-F-27c6-5301.patch"
         "61-goodixmilanf.rules")
 sha256sums=('SKIP'
-            '227b734a24e5a06af502745199ac729a0a85e606c57471156bff319aafafaeb0'
+            '3d5e9bf27aec6dab502ac6e986fa044d2941b9f0ddf5190615ce4cb191135f09'
             '2e4a41571ea9648c0e9c056060c353c16c5aa7068968d9d0cbf43529f21646ba')
 
 prepare() {

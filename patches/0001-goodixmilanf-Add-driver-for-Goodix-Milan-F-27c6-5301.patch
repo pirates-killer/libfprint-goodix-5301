@@ -1,4 +1,4 @@
-From 100d7043a6dd7444384b9d5c6a6198152e142b48 Mon Sep 17 00:00:00 2001
+From 28e227aeedaaa20fad863a8f04a3aa621a99cf7f Mon Sep 17 00:00:00 2001
 From: pirates-killer <5260852+pirates-killer@users.noreply.github.com>
 Date: Fri, 20 Nov 2026 03:46:25 +0800
 Subject: [PATCH] goodixmilanf: Add driver for Goodix Milan F (27c6:5301)
@@ -1683,5 +1683,5 @@ index ab09dc1d..03ec3d6e 100644
          install_udev_rules = true
  
 -- 
-2.56.0
+2.56.1
 

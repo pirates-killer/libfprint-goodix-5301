@@ -30,8 +30,8 @@ this driver, so `fprintd` keeps working.
 |---|---|---|
 | Ubuntu 24.04 (should also work on 24.04-based distros such as Linux Mint 22 and Pop!_OS 24.04) | `libfprint-2-2_…ubuntu24.04_amd64.deb` | `sudo apt install ./libfprint-2-2_*ubuntu24.04_amd64.deb fprintd libpam-fprintd` |
 | Debian 12 | `libfprint-2-2_…deb12_amd64.deb` | `sudo apt install ./libfprint-2-2_*deb12_amd64.deb fprintd libpam-fprintd` |
-| Fedora 45 | `libfprint-1.94.100-100.goodixmilanf1.fc45.x86_64.rpm` | `sudo dnf install ./libfprint-*.fc45.x86_64.rpm fprintd fprintd-pam` |
-| Arch, Omarchy, Manjaro, EndeavourOS | `libfprint-goodixmilanf-…pkg.tar.zst` | `sudo pacman -U libfprint-goodixmilanf-*.pkg.tar.zst` (or build it, below) |
+| Fedora 45 | `libfprint-1.94.100-100.goodixmilanf2.fc45.x86_64.rpm` | `sudo dnf install ./libfprint-*.fc45.x86_64.rpm fprintd fprintd-pam` |
+| Arch, Omarchy, Manjaro, EndeavourOS | `libfprint-goodixmilanf-…pkg.tar.zst` | `sudo pacman -U libfprint-goodixmilanf-*.pkg.tar.zst` (prebuilt against opencv 5.1; if pacman reports a missing `libopencv_*.so`, build it, below) |
 
 Then restart fprintd so it loads the new library: `sudo systemctl stop fprintd`.
 
@@ -82,7 +82,7 @@ and Fedora 45:
 ```
 git clone https://gitlab.freedesktop.org/libfprint/libfprint.git
 cd libfprint
-git checkout 8b6e4e39bee58de2774222e3730269def470b157
+git checkout e7d5dff00aec813df43ed8d13dcd5b5e6ee1ca9b
 git apply /path/to/libfprint-goodix-5301/patches/0001-goodixmilanf-Add-driver-for-Goodix-Milan-F-27c6-5301.patch
 meson setup build --prefix=/usr -Ddoc=false -Dgtk-examples=false -Dintrospection=false
 ninja -C build

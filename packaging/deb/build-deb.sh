@@ -3,9 +3,9 @@
 # libfprint + the goodixmilanf driver. Run on the target Debian/Ubuntu
 # release (as root, e.g. in a container):  sh build-deb.sh [OUTDIR]
 set -eu
-COMMIT=8b6e4e39bee58de2774222e3730269def470b157
+COMMIT=e7d5dff00aec813df43ed8d13dcd5b5e6ee1ca9b
 UPVER=1.94.100
-PKGREV=1
+PKGREV=2
 HERE=$(cd "$(dirname "$0")" && pwd)
 REPO=$(cd "$HERE/../.." && pwd)
 OUT=${1:-$PWD}
